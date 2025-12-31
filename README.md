@@ -2,7 +2,7 @@
 
 # LinkedIn Year-End Report
 
-### Transform Your Analytics Into A Stunning 14-Page PDF
+### Transform Your Analytics Into A Stunning PDF
 
 <br>
 
