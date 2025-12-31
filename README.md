@@ -9,13 +9,12 @@
 <br>
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com)
-[![Claude Code](https://img.shields.io/badge/Claude_Code-191919?style=for-the-badge&logo=anthropic&logoColor=white)](https://claude.ai/claude-code)
 [![NotebookLM](https://img.shields.io/badge/NotebookLM-4285F4?style=for-the-badge&logo=google&logoColor=white)](https://notebooklm.google.com)
 
 <br>
 
 ```
-Export Data  →  AI Analysis  →  Generate Slides  →  Brand & Share
+Export Data  >  AI Analysis  >  Generate Slides  >  Brand & Share
 ```
 
 <br>
@@ -34,7 +33,7 @@ Export Data  →  AI Analysis  →  Generate Slides  →  Brand & Share
 
 ## Why This Matters
 
-LinkedIn's algorithm in 2025 rewards **authentic storytelling** over generic content. A year-end report isn't just vanity metrics — it's:
+LinkedIn's algorithm in 2025 rewards **authentic storytelling** over generic content. A year-end report isn't just vanity metrics, it's:
 
 - **Social proof** for your personal brand
 - **Content** that drives engagement (document posts avg. 6.1% engagement)
@@ -53,7 +52,7 @@ LinkedIn's algorithm in 2025 rewards **authentic storytelling** over generic con
 | Tool | Purpose | Why It's Perfect |
 |:-----|:--------|:-----------------|
 | **LinkedIn Analytics** | Export raw data | Native `.xlsx` with impressions, engagement, demographics |
-| **Claude Code** | AI-powered analysis | Understands your codebase, generates markdown reports, edits PDFs |
+| **AI Assistant** | AI-powered analysis | Understands your data, generates markdown reports, edits PDFs |
 | **Google NotebookLM** | Slide generation | Nano Banana Pro model creates stunning visuals from your content |
 
 <br>
@@ -63,8 +62,8 @@ LinkedIn's algorithm in 2025 rewards **authentic storytelling** over generic con
 
 <br>
 
-### Claude Code
-Anthropic's agentic coding tool that lives in your terminal. Unlike web-based AI assistants, it:
+### AI Assistant
+Any agentic AI coding tool that lives in your terminal. Unlike web-based AI assistants, it:
 - Reads and processes Excel files directly
 - Generates comprehensive markdown reports
 - Edits PDFs programmatically (removes branding, adds hyperlinks)
@@ -72,8 +71,8 @@ Anthropic's agentic coding tool that lives in your terminal. Unlike web-based AI
 
 ### Google NotebookLM
 Google's AI research tool now features slide deck generation:
-- **Detailed Deck**: Comprehensive slides with full text — perfect for sharing
-- **Presenter Slides**: Clean visuals with talking points — perfect for presenting
+- **Detailed Deck**: Comprehensive slides with full text, perfect for sharing
+- **Presenter Slides**: Clean visuals with talking points, perfect for presenting
 - Powered by **Nano Banana Pro** for professional image generation
 - Exports directly to PDF
 
@@ -96,11 +95,11 @@ Before creating your report, understand where you stand:
 | Metric | Average | Good | Exceptional |
 |:-------|:-------:|:----:|:-----------:|
 | **Engagement Rate** | 2% | 3-5% | 5%+ |
-| **Multi-Image Posts** | — | — | 6.6% avg |
-| **Document Posts** | — | — | 6.1% avg |
-| **Video Posts** | — | — | 5.6% avg |
-| **Video Uploads YoY** | +20% | — | — |
-| **Video Views YoY** | +36% | — | — |
+| **Multi-Image Posts** | - | - | 6.6% avg |
+| **Document Posts** | - | - | 6.1% avg |
+| **Video Posts** | - | - | 5.6% avg |
+| **Video Uploads YoY** | +20% | - | - |
+| **Video Views YoY** | +36% | - | - |
 
 </div>
 
@@ -118,12 +117,12 @@ Before creating your report, understand where you stand:
 
 <br>
 
-### `STEP 01` — Export LinkedIn Analytics
+### `STEP 01` Export LinkedIn Analytics
 
 <br>
 
 ```
-LinkedIn Profile → Analytics → Content Performance → Last 365 Days → Export
+LinkedIn Profile > Analytics > Content Performance > Last 365 Days > Export
 ```
 
 <br>
@@ -132,8 +131,8 @@ LinkedIn Profile → Analytics → Content Performance → Last 365 Days → Exp
 1. Your LinkedIn Profile
 2. Click **"Show all analytics"** or **Analytics** section
 3. Go to **Content** tab
-4. Set date range: `Jan 1, 2025` → `Dec 31, 2025`
-5. Click **Export** → Downloads as `.xlsx`
+4. Set date range: `Jan 1, 2025` to `Dec 31, 2025`
+5. Click **Export** to download as `.xlsx`
 
 <br>
 
@@ -152,11 +151,11 @@ LinkedIn Profile → Analytics → Content Performance → Last 365 Days → Exp
 
 <br>
 
-### `STEP 02` — Generate Analysis with Claude Code
+### `STEP 02` Generate Analysis with AI
 
 <br>
 
-Open **Claude Code** (Terminal or VS Code) in your folder containing the `.xlsx` file.
+Open your AI assistant (Terminal or VS Code) in your folder containing the `.xlsx` file.
 
 <br>
 
@@ -177,7 +176,7 @@ system date/time [CURRENT DATE].
 
 <br>
 
-**What Claude Code Does:**
+**What the AI Does:**
 
 | Action | Output |
 |:-------|:-------|
@@ -211,7 +210,7 @@ system date/time [CURRENT DATE].
 
 <br>
 
-### `STEP 03` — Create Slides with NotebookLM
+### `STEP 03` Create Slides with NotebookLM
 
 <br>
 
@@ -246,7 +245,7 @@ Use a modern, minimal aesthetic.
 <br>
 
 5. Review generated slides
-6. Click **⋮** menu → **Download as PDF**
+6. Click **three dots menu** then **Download as PDF**
 
 <br>
 
@@ -254,7 +253,7 @@ Use a modern, minimal aesthetic.
 
 <br>
 
-### `STEP 04` — Brand Your PDF
+### `STEP 04` Brand Your PDF
 
 <br>
 
@@ -262,12 +261,12 @@ The exported PDF has NotebookLM branding. Let's replace it with yours.
 
 <br>
 
-**Back in Claude Code:**
+**Back in your AI assistant:**
 
 ```text
 Edit the PDF file and remove the NotebookLM branding from the bottom
 right of every page. Replace it with my LinkedIn branding:
-"@in/[YOUR-USERNAME]" — make it clickable linking to my profile:
+"@in/[YOUR-USERNAME]" and make it clickable linking to my profile:
 "www.linkedin.com/in/[YOUR-USERNAME]"
 ```
 
@@ -301,17 +300,17 @@ right of every page. Replace it with my LinkedIn branding:
 | Metric | Value | vs Benchmark |
 |:-------|------:|:------------:|
 | **Follower Growth** | +295.6% | Well above avg |
-| **Total Impressions** | 235,253 | — |
-| **Members Reached** | 47,823 | — |
-| **Report Pages** | 14 | — |
-| **Time to Create** | ~30 min | — |
+| **Total Impressions** | 235,253 | - |
+| **Members Reached** | 47,823 | - |
+| **Report Pages** | 14 | - |
+| **Time to Create** | ~30 min | - |
 
 <br>
 
 | | |
 |:---:|:---:|
-| **1,153 → 4,561** | **235K+** |
-| Followers (Start → End) | Impressions |
+| **1,153 to 4,561** | **235K+** |
+| Followers (Start to End) | Impressions |
 | | |
 | **47,823** | **~30 min** |
 | Unique Members | Creation Time |
@@ -360,7 +359,7 @@ When analyzing your LinkedIn performance, focus on these:
     More data = better insights, clearer trends
 
 02  BE SPECIFIC IN PROMPTS
-    Tell Claude exactly what sections you want
+    Tell the AI exactly what sections you want
 
 03  REVIEW THE MARKDOWN
     Edit before sending to NotebookLM
@@ -369,7 +368,7 @@ When analyzing your LinkedIn performance, focus on these:
     Detailed for sharing, Presenter for speaking
 
 05  MATCH YOUR BRAND
-    Ask Claude to use specific colors in PDF branding
+    Ask the AI to use specific colors in PDF branding
 
 06  ADD CLICKABLE LINKS
     Makes your report interactive, drives profile visits
@@ -421,7 +420,6 @@ Based on current LinkedIn data, optimize your 2026 strategy:
 |:---------|:-----|
 | LinkedIn Analytics Guide | [Sprout Social](https://sproutsocial.com/insights/linkedin-analytics/) |
 | 2025 LinkedIn Benchmarks | [Social Insider](https://www.socialinsider.io/social-media-benchmarks/linkedin) |
-| Claude Code Documentation | [GitHub](https://github.com/anthropics/claude-code) |
 | NotebookLM Slide Decks | [Google Support](https://support.google.com/notebooklm/answer/16757456) |
 | NotebookLM Best Practices | [Google Blog](https://blog.google/technology/google-labs/8-ways-to-make-the-most-out-of-slide-decks-in-notebooklm/) |
 
@@ -443,7 +441,7 @@ Based on current LinkedIn data, optimize your 2026 strategy:
 
 <br>
 
-**Questions?** Connect with me on LinkedIn — happy to help you create your own year-end report.
+**Questions?** Connect with me on LinkedIn, happy to help you create your own year-end report.
 
 <br>
 
@@ -455,7 +453,7 @@ Based on current LinkedIn data, optimize your 2026 strategy:
 
 **Strategy by [Sulaiman Ahmed](https://www.linkedin.com/in/sulaimanahmed) | December 2025**
 
-Built with Claude Code + Google NotebookLM
+Built with AI + Google NotebookLM
 
 </sub>
 
